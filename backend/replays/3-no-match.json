@@ -1,0 +1,39 @@
+{
+  "id": "3-no-match",
+  "title": "Nothing matches",
+  "recorded": {
+    "model": "google/gemma-4-e4b",
+    "date": "2026-12-29"
+  },
+  "turns": [
+    {
+      "user": "I only have chicken. Find something that takes less than 10 minutes.",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "4NtAiEDYEeBLIF6Z5661EhPXPyu1COZt",
+                "type": "function",
+                "function": {
+                  "name": "search_recipes",
+                  "arguments": "{\"ingredients\":[\"chicken\"],\"under_minutes\":10}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "586c8bf53f93d1b5",
+          "message": {
+            "role": "assistant",
+            "content": "I couldn't find any recipes using only chicken that take less than 10 minutes. Would you like to relax the time limit or try searching with a different ingredient?"
+          }
+        }
+      ]
+    }
+  ]
+}

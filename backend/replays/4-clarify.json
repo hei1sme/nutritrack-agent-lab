@@ -1,0 +1,22 @@
+{
+  "id": "4-clarify",
+  "title": "Too vague to search",
+  "recorded": {
+    "model": "google/gemma-4-e4b",
+    "date": "2026-12-29"
+  },
+  "turns": [
+    {
+      "user": "I'm hungry. What should I eat?",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "To give you a good recommendation, could you tell me if you have any preferences for ingredients, time limits, or calorie goals?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "suite": "deterministic",
+  "model": null,
+  "date": "2026-12-29",
+  "passed": "10/10",
+  "results": [
+    {
+      "case": "tool selection",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "hard filters",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "follow-up keeps context",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "no match",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "asks when too vague",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "details and pantry",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "write needs approval",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "malformed arguments",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "tool-call limit",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    },
+    {
+      "case": "provider failure",
+      "passed": 1,
+      "trials": 1,
+      "failures": []
+    }
+  ]
+}

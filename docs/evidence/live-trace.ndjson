@@ -1,0 +1,5 @@
+{"type": "start", "conversation_id": "b39c9a3a269e40f9b2f44ed6d2a3ddbb", "mode": "live"}
+{"type": "model", "elapsed_ms": 1564.71, "emitted": ["search_recipes"]}
+{"type": "tool", "call_id": "VJG9NNwhydb1ckWQEXuua3EVAEJOMgbu", "name": "search_recipes", "status": "ok", "arguments": {"ingredients": ["eggs", "tomatoes"], "at_most_minutes": 19, "at_most_kcal": 499}, "result": {"match_count": 2, "recipes": [{"recipe_id": "r01", "name": "Tomato Egg Stir-Fry", "minutes": 12, "kcal_per_serving": 318, "protein_g": 18, "ingredients": ["egg", "tomato"]}, {"recipe_id": "r02", "name": "Tomato Egg Drop Soup", "minutes": 15, "kcal_per_serving": 169, "protein_g": 12, "ingredients": ["egg", "tomato"]}]}, "elapsed_ms": 0.86}
+{"type": "model", "elapsed_ms": 2140.8, "emitted": []}
+{"type": "reply", "text": "I found two options for you. I recommend the Tomato Egg Stir-Fry (r01). It takes only 12 minutes to make and is 318 kcal per serving, which fits your criteria perfectly.", "ungrounded": []}

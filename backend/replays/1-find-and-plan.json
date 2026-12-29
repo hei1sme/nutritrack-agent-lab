@@ -1,0 +1,97 @@
+{
+  "id": "1-find-and-plan",
+  "title": "Find a meal, then plan it",
+  "recorded": {
+    "model": "google/gemma-4-e4b",
+    "date": "2026-12-29"
+  },
+  "turns": [
+    {
+      "user": "I have eggs and tomatoes. Find a meal under 500 kcal that takes less than 20 minutes.",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "QNqQtfNiNaIqNwRDzr6ZyEtEHzArlWV1",
+                "type": "function",
+                "function": {
+                  "name": "search_recipes",
+                  "arguments": "{\"at_most_kcal\":499,\"at_most_minutes\":19,\"ingredients\":[\"eggs\",\"tomatoes\"]}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "2d691350b9bdaf80",
+          "message": {
+            "role": "assistant",
+            "content": "I found two options for you. I recommend the Tomato Egg Stir-Fry (r01). It takes only 12 minutes to make and is 318 kcal per serving, which fits your criteria perfectly."
+          }
+        }
+      ]
+    },
+    {
+      "user": "Make it under 200 kcal instead.",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "1IcGq7GVoFzhZ6eaRDRkzsvD2eEobLR4",
+                "type": "function",
+                "function": {
+                  "name": "search_recipes",
+                  "arguments": "{\"at_most_kcal\":199,\"at_most_minutes\":19,\"ingredients\":[\"eggs\",\"tomatoes\"]}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "3070fbb703c81dd2",
+          "message": {
+            "role": "assistant",
+            "content": "The Tomato Egg Drop Soup (r02) is the best choice. It takes 15 minutes and is only 169 kcal per serving, keeping you under your 200 kcal limit!"
+          }
+        }
+      ]
+    },
+    {
+      "user": "Plan that for dinner today, 2 servings.",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "aM0Fn2KJKBXLatnyYLSPDg1sSD1g22o9",
+                "type": "function",
+                "function": {
+                  "name": "propose_meal_plan",
+                  "arguments": "{\"items\":[{\"day\":1,\"meal\":\"dinner\",\"recipe_id\":\"r02\",\"servings\":2}]}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "c34f9a0dae09f779",
+          "message": {
+            "role": "assistant",
+            "content": "I have prepared a preview for your dinner today: Tomato Egg Drop Soup (r02) for 2 servings. Each serving is 169 kcal. Please remember that you must click Approve to finalize this meal plan."
+          }
+        }
+      ]
+    }
+  ]
+}

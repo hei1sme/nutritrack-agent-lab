@@ -1,0 +1,584 @@
+{
+ "provenance": {
+  "source": "synthetic",
+  "dataset": "nutritrack-agent-lab seed v1",
+  "method": "Hand-written demo recipes. Macros are invented; kcal = 4 x protein + 4 x carbs + 9 x fat.",
+  "not_for": "dietary or medical use"
+ },
+ "pantry": [
+  "egg",
+  "tomato",
+  "rice",
+  "tofu",
+  "banana",
+  "oats",
+  "garlic",
+  "oil",
+  "salt",
+  "sugar",
+  "fish sauce",
+  "soy sauce"
+ ],
+ "recipes": [
+  {
+   "id": "r01",
+   "name": "Tomato Egg Stir-Fry",
+   "minutes": 12,
+   "servings": 2,
+   "kcal": 318,
+   "protein_g": 18,
+   "carbs_g": 12,
+   "fat_g": 22,
+   "ingredients": {
+    "egg": "4",
+    "tomato": "3 medium"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "fish sauce": "2 tsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Softly scramble the eggs and set aside.",
+    "Fry the garlic, add tomato wedges and cook until they slump.",
+    "Return the eggs, season with fish sauce and fold together."
+   ]
+  },
+  {
+   "id": "r02",
+   "name": "Tomato Egg Drop Soup",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 169,
+   "protein_g": 12,
+   "carbs_g": 10,
+   "fat_g": 9,
+   "ingredients": {
+    "egg": "2",
+    "tomato": "3 medium"
+   },
+   "staples": {
+    "garlic": "1 clove",
+    "salt": "1/2 tsp",
+    "oil": "2 tsp"
+   },
+   "steps": [
+    "Fry garlic and chopped tomato until saucy.",
+    "Add 700 ml water and simmer for 6 minutes.",
+    "Stir in the beaten egg in a thin stream."
+   ]
+  },
+  {
+   "id": "r03",
+   "name": "Baked Eggs in Tomato Sauce",
+   "minutes": 20,
+   "servings": 2,
+   "kcal": 286,
+   "protein_g": 17,
+   "carbs_g": 14,
+   "fat_g": 18,
+   "ingredients": {
+    "egg": "4",
+    "tomato": "5 medium"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Cook the tomatoes down with garlic.",
+    "Make four wells and crack in the eggs.",
+    "Cover until the whites set."
+   ]
+  },
+  {
+   "id": "r04",
+   "name": "Crispy Eggs with Tomato Relish",
+   "minutes": 10,
+   "servings": 1,
+   "kcal": 500,
+   "protein_g": 20,
+   "carbs_g": 15,
+   "fat_g": 40,
+   "ingredients": {
+    "egg": "3",
+    "tomato": "2 medium"
+   },
+   "staples": {
+    "oil": "2 tbsp",
+    "sugar": "1 tsp"
+   },
+   "steps": [
+    "Simmer chopped tomato with sugar.",
+    "Fry the eggs in hot oil until the edges crisp.",
+    "Spoon the relish over."
+   ]
+  },
+  {
+   "id": "r05",
+   "name": "Slow Tomato Frittata",
+   "minutes": 35,
+   "servings": 3,
+   "kcal": 344,
+   "protein_g": 21,
+   "carbs_g": 11,
+   "fat_g": 24,
+   "ingredients": {
+    "egg": "6",
+    "tomato": "4 medium"
+   },
+   "staples": {
+    "oil": "1 tbsp",
+    "salt": "1/2 tsp"
+   },
+   "steps": [
+    "Roast the tomatoes for 15 minutes.",
+    "Pour over the beaten eggs.",
+    "Bake until just set."
+   ]
+  },
+  {
+   "id": "r06",
+   "name": "Cheesy Tomato Omelette",
+   "minutes": 10,
+   "servings": 1,
+   "kcal": 419,
+   "protein_g": 26,
+   "carbs_g": 9,
+   "fat_g": 31,
+   "ingredients": {
+    "egg": "3",
+    "tomato": "1 medium",
+    "cheese": "40 g"
+   },
+   "staples": {
+    "oil": "1 tsp"
+   },
+   "steps": [
+    "Beat and pour the eggs into a hot pan.",
+    "Add tomato and cheese.",
+    "Fold and serve."
+   ]
+  },
+  {
+   "id": "r07",
+   "name": "Egg Fried Rice",
+   "minutes": 14,
+   "servings": 2,
+   "kcal": 434,
+   "protein_g": 15,
+   "carbs_g": 62,
+   "fat_g": 14,
+   "ingredients": {
+    "egg": "3",
+    "rice": "400 g cooked"
+   },
+   "staples": {
+    "soy sauce": "1 tbsp",
+    "garlic": "2 cloves",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Scramble the eggs and set aside.",
+    "Fry garlic and cold rice until loose.",
+    "Add the eggs and soy sauce."
+   ]
+  },
+  {
+   "id": "r08",
+   "name": "Tomato Egg Rice Bowl",
+   "minutes": 18,
+   "servings": 2,
+   "kcal": 476,
+   "protein_g": 17,
+   "carbs_g": 66,
+   "fat_g": 16,
+   "ingredients": {
+    "egg": "4",
+    "tomato": "3 medium",
+    "rice": "400 g cooked"
+   },
+   "staples": {
+    "fish sauce": "2 tsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Warm the rice.",
+    "Cook tomato to a sauce and fold in soft eggs.",
+    "Season and serve over the rice."
+   ]
+  },
+  {
+   "id": "r09",
+   "name": "Garlic Tofu with Spinach",
+   "minutes": 12,
+   "servings": 2,
+   "kcal": 255,
+   "protein_g": 19,
+   "carbs_g": 11,
+   "fat_g": 15,
+   "ingredients": {
+    "tofu": "300 g",
+    "spinach": "200 g"
+   },
+   "staples": {
+    "garlic": "3 cloves",
+    "soy sauce": "1 tbsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Brown the tofu.",
+    "Add garlic, then spinach until wilted.",
+    "Season with soy sauce."
+   ]
+  },
+  {
+   "id": "r10",
+   "name": "Tofu in Tomato Sauce",
+   "minutes": 18,
+   "servings": 2,
+   "kcal": 315,
+   "protein_g": 20,
+   "carbs_g": 16,
+   "fat_g": 19,
+   "ingredients": {
+    "tofu": "350 g",
+    "tomato": "4 medium"
+   },
+   "staples": {
+    "fish sauce": "1 tbsp",
+    "sugar": "1 tsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Fry the tofu until golden.",
+    "Cook the tomatoes to a sauce with fish sauce and sugar.",
+    "Simmer the tofu in the sauce for 5 minutes."
+   ]
+  },
+  {
+   "id": "r11",
+   "name": "Lemongrass Chicken",
+   "minutes": 25,
+   "servings": 2,
+   "kcal": 328,
+   "protein_g": 38,
+   "carbs_g": 8,
+   "fat_g": 16,
+   "ingredients": {
+    "chicken": "350 g",
+    "lemongrass": "2 stalks"
+   },
+   "staples": {
+    "fish sauce": "1 tbsp",
+    "sugar": "2 tsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Coat the chicken in minced lemongrass and fish sauce.",
+    "Rest for 10 minutes.",
+    "Stir-fry over high heat until cooked through."
+   ]
+  },
+  {
+   "id": "r12",
+   "name": "Chicken Spinach Soup",
+   "minutes": 22,
+   "servings": 2,
+   "kcal": 244,
+   "protein_g": 34,
+   "carbs_g": 9,
+   "fat_g": 8,
+   "ingredients": {
+    "chicken": "300 g",
+    "spinach": "200 g"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "salt": "1/2 tsp"
+   },
+   "steps": [
+    "Simmer the chicken with garlic for 15 minutes.",
+    "Shred it and return it to the pot.",
+    "Add spinach until wilted."
+   ]
+  },
+  {
+   "id": "r13",
+   "name": "Ginger Chicken Rice",
+   "minutes": 35,
+   "servings": 2,
+   "kcal": 567,
+   "protein_g": 40,
+   "carbs_g": 68,
+   "fat_g": 15,
+   "ingredients": {
+    "chicken": "350 g",
+    "rice": "180 g dry",
+    "ginger": "30 g"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Fry ginger and garlic, then coat the rice.",
+    "Add water and lay the chicken on top.",
+    "Cover and cook until the rice is tender."
+   ]
+  },
+  {
+   "id": "r14",
+   "name": "Banana Oat Pancakes",
+   "minutes": 15,
+   "servings": 2,
+   "kcal": 354,
+   "protein_g": 14,
+   "carbs_g": 52,
+   "fat_g": 10,
+   "ingredients": {
+    "banana": "2",
+    "oats": "100 g",
+    "egg": "2"
+   },
+   "staples": {
+    "oil": "2 tsp"
+   },
+   "steps": [
+    "Blend everything except the oil.",
+    "Fry small rounds until bubbles form.",
+    "Flip and finish."
+   ]
+  },
+  {
+   "id": "r15",
+   "name": "Overnight Oats",
+   "minutes": 5,
+   "servings": 1,
+   "kcal": 328,
+   "protein_g": 16,
+   "carbs_g": 48,
+   "fat_g": 8,
+   "ingredients": {
+    "oats": "60 g",
+    "yogurt": "150 g"
+   },
+   "staples": {
+    "sugar": "1 tsp"
+   },
+   "steps": [
+    "Stir everything together.",
+    "Chill overnight; the 5 minutes covers hands-on time only."
+   ]
+  },
+  {
+   "id": "r16",
+   "name": "Banana Yogurt Bowl",
+   "minutes": 5,
+   "servings": 1,
+   "kcal": 261,
+   "protein_g": 12,
+   "carbs_g": 42,
+   "fat_g": 5,
+   "ingredients": {
+    "banana": "1",
+    "yogurt": "200 g"
+   },
+   "staples": {},
+   "steps": [
+    "Slice the banana.",
+    "Serve over the yogurt."
+   ]
+  },
+  {
+   "id": "r17",
+   "name": "Garlic Shrimp Noodles",
+   "minutes": 16,
+   "servings": 2,
+   "kcal": 489,
+   "protein_g": 29,
+   "carbs_g": 64,
+   "fat_g": 13,
+   "ingredients": {
+    "shrimp": "250 g",
+    "noodles": "180 g dry"
+   },
+   "staples": {
+    "garlic": "4 cloves",
+    "soy sauce": "1 tbsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Boil the noodles.",
+    "Fry garlic and shrimp until pink.",
+    "Toss with the noodles and soy sauce."
+   ]
+  },
+  {
+   "id": "r18",
+   "name": "Shrimp Tomato Soup",
+   "minutes": 19,
+   "servings": 2,
+   "kcal": 211,
+   "protein_g": 24,
+   "carbs_g": 13,
+   "fat_g": 7,
+   "ingredients": {
+    "shrimp": "250 g",
+    "tomato": "3 medium"
+   },
+   "staples": {
+    "fish sauce": "1 tbsp",
+    "oil": "2 tsp"
+   },
+   "steps": [
+    "Cook tomato in oil until soft.",
+    "Add water and simmer for 8 minutes.",
+    "Poach the shrimp and season."
+   ]
+  },
+  {
+   "id": "r19",
+   "name": "Beef and Tomato Stir-Fry",
+   "minutes": 17,
+   "servings": 2,
+   "kcal": 373,
+   "protein_g": 32,
+   "carbs_g": 14,
+   "fat_g": 21,
+   "ingredients": {
+    "beef": "300 g",
+    "tomato": "3 medium"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "soy sauce": "1 tbsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Sear the sliced beef and set aside.",
+    "Cook garlic and tomato until juicy.",
+    "Return the beef and season."
+   ]
+  },
+  {
+   "id": "r20",
+   "name": "Ginger Beef Noodle Soup",
+   "minutes": 45,
+   "servings": 2,
+   "kcal": 573,
+   "protein_g": 35,
+   "carbs_g": 70,
+   "fat_g": 17,
+   "ingredients": {
+    "beef": "300 g",
+    "noodles": "180 g dry",
+    "ginger": "40 g"
+   },
+   "staples": {
+    "fish sauce": "1 tbsp",
+    "salt": "1/2 tsp"
+   },
+   "steps": [
+    "Simmer ginger and beef for 35 minutes.",
+    "Boil the noodles separately.",
+    "Slice the beef and assemble."
+   ]
+  },
+  {
+   "id": "r21",
+   "name": "Mushroom Spinach Omelette",
+   "minutes": 13,
+   "servings": 1,
+   "kcal": 323,
+   "protein_g": 22,
+   "carbs_g": 7,
+   "fat_g": 23,
+   "ingredients": {
+    "egg": "3",
+    "mushroom": "100 g",
+    "spinach": "60 g"
+   },
+   "staples": {
+    "oil": "2 tsp",
+    "salt": "1/4 tsp"
+   },
+   "steps": [
+    "Brown the mushrooms and wilt the spinach.",
+    "Pour in the beaten eggs.",
+    "Fold when nearly set."
+   ]
+  },
+  {
+   "id": "r22",
+   "name": "Mushroom Rice",
+   "minutes": 28,
+   "servings": 2,
+   "kcal": 419,
+   "protein_g": 9,
+   "carbs_g": 71,
+   "fat_g": 11,
+   "ingredients": {
+    "mushroom": "250 g",
+    "rice": "180 g dry"
+   },
+   "staples": {
+    "garlic": "2 cloves",
+    "soy sauce": "1 tbsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Brown the mushrooms with garlic.",
+    "Add rice, water and soy sauce.",
+    "Cover and cook until tender."
+   ]
+  },
+  {
+   "id": "r23",
+   "name": "Tofu Carrot Noodles",
+   "minutes": 19,
+   "servings": 2,
+   "kcal": 513,
+   "protein_g": 23,
+   "carbs_g": 67,
+   "fat_g": 17,
+   "ingredients": {
+    "tofu": "300 g",
+    "carrot": "2",
+    "noodles": "180 g dry"
+   },
+   "staples": {
+    "soy sauce": "2 tbsp",
+    "oil": "1 tbsp"
+   },
+   "steps": [
+    "Boil the noodles.",
+    "Brown the tofu, then soften the carrot.",
+    "Toss together with soy sauce."
+   ]
+  },
+  {
+   "id": "r24",
+   "name": "Cucumber Egg Salad",
+   "minutes": 9,
+   "servings": 1,
+   "kcal": 245,
+   "protein_g": 15,
+   "carbs_g": 8,
+   "fat_g": 17,
+   "ingredients": {
+    "egg": "2",
+    "cucumber": "1"
+   },
+   "staples": {
+    "oil": "1 tsp",
+    "salt": "1/4 tsp"
+   },
+   "steps": [
+    "Boil the eggs for 7 minutes.",
+    "Slice the cucumber and eggs.",
+    "Dress with oil and salt."
+   ]
+  }
+ ]
+}

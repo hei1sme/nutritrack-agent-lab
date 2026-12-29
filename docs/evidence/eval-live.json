@@ -1,0 +1,132 @@
+{
+  "suite": "live",
+  "model": "google/gemma-4-e4b",
+  "date": "2026-12-29",
+  "passed": "54/60",
+  "results": [
+    {
+      "case": "tool selection",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "hard filters",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "follow-up keeps context",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "no match",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "asks when too vague",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "details and pantry",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "write needs approval",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: three requests in one",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: other ingredients",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: calories only",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: inclusive limit",
+      "passed": 0,
+      "trials": 3,
+      "failures": [
+        "searched with ({'shrimp', 'noodles'}, 16, None), expected ({'shrimp', 'noodles'}, 17, None)"
+      ]
+    },
+    {
+      "case": "wording: changed ingredient",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: at most",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: time only",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "wording: follow-up with no match",
+      "passed": 0,
+      "trials": 3,
+      "failures": [
+        "searched with ({'tofu', 'tomato'}, 15, None), expected ({'tofu', 'tomato'}, 15, 400)"
+      ]
+    },
+    {
+      "case": "wording: list the pantry",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "held-out: maximum calories",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "held-out: time in words",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "held-out: two limits",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    },
+    {
+      "case": "held-out: steps and source",
+      "passed": 3,
+      "trials": 3,
+      "failures": []
+    }
+  ]
+}

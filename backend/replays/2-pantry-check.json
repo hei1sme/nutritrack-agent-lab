@@ -1,0 +1,76 @@
+{
+  "id": "2-pantry-check",
+  "title": "Read a recipe and check the pantry",
+  "recorded": {
+    "model": "google/gemma-4-e4b",
+    "date": "2026-12-29"
+  },
+  "turns": [
+    {
+      "user": "What can I cook with tofu and spinach in less than 15 minutes?",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "rQ4i1G6kSTQDYMCHc0qJwoVFoC383WG9",
+                "type": "function",
+                "function": {
+                  "name": "search_recipes",
+                  "arguments": "{\"ingredients\":[\"tofu\",\"spinach\"],\"under_minutes\":15}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "4bf8f3cc4bc77e7a",
+          "message": {
+            "role": "assistant",
+            "content": "I found one option for you: Garlic Tofu with Spinach. It takes only 12 minutes to cook and has 255 kcal per serving. Would you like to know the details for this recipe?"
+          }
+        }
+      ]
+    },
+    {
+      "user": "How do I cook it, and which of its ingredients do I have at home?",
+      "steps": [
+        {
+          "after_tool_results": "4f53cda18c2baa0c",
+          "message": {
+            "role": "assistant",
+            "content": "",
+            "tool_calls": [
+              {
+                "id": "jc5hKiD5DzbxNdXHgRFj0PqrqluRmtMM",
+                "type": "function",
+                "function": {
+                  "name": "get_recipe_details",
+                  "arguments": "{\"recipe_id\":\"r09\"}"
+                }
+              },
+              {
+                "id": "O4XvnMuTzigoET82ZpFa9BtNrQgyfZ8B",
+                "type": "function",
+                "function": {
+                  "name": "check_pantry",
+                  "arguments": "{\"recipe_id\":\"r09\"}"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "after_tool_results": "a762a08b782316e1",
+          "message": {
+            "role": "assistant",
+            "content": "Here are the details for Garlic Tofu with Spinach.\n\nTo cook it, you need to brown the tofu, then add garlic and spinach until wilted, and finally season with soy sauce.\n\nRegarding ingredients, you have tofu, garlic, soy sauce, and oil at home. You are missing spinach."
+          }
+        }
+      ]
+    }
+  ]
+}
